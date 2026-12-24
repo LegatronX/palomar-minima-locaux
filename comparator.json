@@ -1,0 +1,37 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "LocalMinima.theorem_1_1",
+    "LocalMinima.theorem_1_1_odd",
+    "LocalMinima.theorem_1_2",
+    "LocalMinima.theorem_1_2_part1",
+    "LocalMinima.theorem_1_2_part2",
+    "LocalMinima.theorem_1_2_part3",
+    "LocalMinima.theorem_1_3",
+    "LocalMinima.theorem_1_3_no_trap",
+    "LocalMinima.theorem_1_3_gain",
+    "LocalMinima.corollary_1_4",
+    "LocalMinima.corollary_1_4_chord",
+    "LocalMinima.corollary_1_4_log",
+    "LocalMinima.corollary_1_4_periodic",
+    "LocalMinima.corollary_1_4_periodic_power",
+    "LocalMinima.corollary_1_4_periodic_geom",
+    "LocalMinima.theorem_1_5_part1",
+    "LocalMinima.theorem_1_5_part2",
+    "LocalMinima.theorem_1_5_part3",
+    "LocalMinima.theorem_1_5_part4",
+    "LocalMinima.theorem_1_6",
+    "LocalMinima.corollary_1_7",
+    "LocalMinima.corollary_1_7_traps",
+    "LocalMinima.corollary_1_8",
+    "LocalMinima.corollary_1_9",
+    "LocalMinima.proposition_6_1"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

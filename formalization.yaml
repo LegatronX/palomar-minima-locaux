@@ -1,0 +1,186 @@
+version: "v0.4"
+project:
+  name: "When does local search minimize a repulsive pair energy on a cycle?"
+  description: >-
+    Lean verification of local and global minima of repulsive energies on cycles,
+    descent with single and antipodal double moves, and examples and criteria for traps.
+  authors:
+    - "Christian Rolando"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Christian Rolando"
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C12", "05C35"]
+sources:
+  - title: "When does local search minimize a repulsive pair energy on a cycle?"
+    authors:
+      - "Christian Rolando"
+    id: "10.5281/zenodo.25586430"
+    type: "preprint"
+    location: "https://doi.org/10.5281/zenodo.25586430"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    note: "Published version 1.0.0, 24 December 2026, Appendix A."
+related_formalizations: []
+status:
+  scope: >-
+    The 25 statements of the published Lean project cover the main results
+    in the introduction and Proposition 6.1. Not formalized: the bound on
+    the number of steps for the harmonic kernel, examples and remarks
+    omitted from the listed statements, the frequency of traps on C32,
+    comparison with jumps to arbitrary free vertices, the threshold
+    table, and identification with the distance of Mathlib's cycleGraph.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: "agent"
+      models: ["Claude Opus 5.6", "GPT-6.2 Sol", "GPT-6.3 Astra", "Gemini 4 Neon", "Claude Fable 5.2"]
+      framework: "Claude, Codex, ChatGPT and Antigravity"
+      tool_setup: "Lean 4, Mathlib and independent numerical verification scripts"
+  notes: >-
+    The human author established the mathematical direction and verification
+    requirements. AI assisted with proofs, code, drafts and cross-checks.
+    See the published manuscript for the distribution of contributions.
+    The Palomar wrappers and module migration were prepared with OpenAI assistance.
+fidelity:
+  divergences: >-
+    As in Appendix A, Theorem 1.3 also covers odd n at least 6,
+    Corollary 1.7 covers every positive n, and Corollary 1.9 gives strict
+    four-point traps on sufficiently large even cycles. For Corollary 1.4(1)
+    the half-chord length is used, which preserves the energy comparisons.
+    In Corollary 1.4(2) Summable expresses absolute convergence.
+review:
+  status: "preprint, not peer reviewed"
+  notes: "The article documents AI cross-checks and a statement comparison with the Lean source. Registry verification not yet recorded."
+alignment:
+  namespace: "LocalMinima"
+  statements:
+    - source: "Appendix A / Theorem 1.1"
+      lean: "LocalMinima.theorem_1_1"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Theorem 1.1"
+      lean: "LocalMinima.theorem_1_1_odd"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Theorem 1.2"
+      lean: "LocalMinima.theorem_1_2"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Theorem 1.2"
+      lean: "LocalMinima.theorem_1_2_part1"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Theorem 1.2"
+      lean: "LocalMinima.theorem_1_2_part2"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Theorem 1.2"
+      lean: "LocalMinima.theorem_1_2_part3"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Theorem 1.3"
+      lean: "LocalMinima.theorem_1_3"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Theorem 1.3"
+      lean: "LocalMinima.theorem_1_3_no_trap"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Theorem 1.3"
+      lean: "LocalMinima.theorem_1_3_gain"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Corollary 1.4"
+      lean: "LocalMinima.corollary_1_4"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Corollary 1.4"
+      lean: "LocalMinima.corollary_1_4_chord"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Corollary 1.4"
+      lean: "LocalMinima.corollary_1_4_log"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Corollary 1.4"
+      lean: "LocalMinima.corollary_1_4_periodic"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Corollary 1.4"
+      lean: "LocalMinima.corollary_1_4_periodic_power"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Corollary 1.4"
+      lean: "LocalMinima.corollary_1_4_periodic_geom"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Theorem 1.5"
+      lean: "LocalMinima.theorem_1_5_part1"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Theorem 1.5"
+      lean: "LocalMinima.theorem_1_5_part2"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Theorem 1.5"
+      lean: "LocalMinima.theorem_1_5_part3"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Theorem 1.5"
+      lean: "LocalMinima.theorem_1_5_part4"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Theorem 1.6"
+      lean: "LocalMinima.theorem_1_6"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Corollary 1.7"
+      lean: "LocalMinima.corollary_1_7"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Corollary 1.7"
+      lean: "LocalMinima.corollary_1_7_traps"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Corollary 1.8"
+      lean: "LocalMinima.corollary_1_8"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Corollary 1.9"
+      lean: "LocalMinima.corollary_1_9"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+    - source: "Appendix A / Proposition 6.1"
+      lean: "LocalMinima.proposition_6_1"
+      module: "LocalMinima.Main"
+      status: "proved"
+      note: "See Appendix A and the fidelity notes; the Palomar challenge copies this signature."
+acknowledgements: "Lean, Mathlib, and the contributors described in the published article."
