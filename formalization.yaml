@@ -2,8 +2,7 @@ version: "v0.4"
 project:
   name: "When does local search minimize a repulsive pair energy on a cycle?"
   description: >-
-    Lean verification of local and global minima of repulsive energies on cycles,
-    descent with single and antipodal double moves, and examples and criteria for traps.
+    Lean verification of local and global minima of repulsive energies on cycles, descent with single and antipodal double moves, and examples and criteria for traps.
   authors:
     - "Christian Rolando"
   license: "Apache-2.0"
