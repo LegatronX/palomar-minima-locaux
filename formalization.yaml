@@ -21,11 +21,8 @@ sources:
     location: "https://doi.org/10.5281/zenodo.25586430"
     relationship: "formalizes"
     license: "CC-BY-4.0"
-    note: "Zenodo preprint, version 1.0.0, 24 December 2026, Appendix A."
-related_formalizations:
-  - id: "https://github.com/kei825/open-questions-2026/tree/d40fc3a/music/maximally-even-energy"
-    relationship: "independent"
-    note: "Keita Baba's earlier Lean formalization of examples for Bushaw–Cody–Leffler Question 5.3, cited in the preprint. This project does not import it."
+    note: "Zenodo preprint, version 1.0.0, 24 December 2026. Appendix A gives the Lean statements; the Relation to earlier work section credits overlapping examples, including the independently rediscovered C32 example."
+related_formalizations: []
 status:
   scope: >-
     The 25 statements of the published Lean project cover the main results
