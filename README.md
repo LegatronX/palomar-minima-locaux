@@ -54,16 +54,6 @@ As in Appendix A, Theorem 1.3 includes odd `n ≥ 6`. The half-chord
 normalization in Corollary 1.4(1) preserves energy comparisons. The
 `Summable` condition in Corollary 1.4(2) expresses absolute convergence.
 
-## Earlier work
-
-The paper credits [Keita Baba's earlier answer to Bushaw–Cody–Leffler,
-Question 5.3](https://github.com/kei825/open-questions-2026/tree/d40fc3a/music/maximally-even-energy),
-including the harmonic trap on `C_32` and its family on cycles of length
-`4x` for `x ≥ 8`. Baba's repository also contains a separate Lean
-formalization. The present development does not import it. Its scope is
-the criteria for when single moves suffice and the results on double
-moves and other kernels listed above.
-
 ## Reading the statements
 
 * A configuration is a map `x : ZMod n → Bool`; `count x` is its number of points.
