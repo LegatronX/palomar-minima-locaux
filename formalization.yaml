@@ -22,17 +22,10 @@ sources:
     relationship: "formalizes"
     license: "CC-BY-4.0"
     note: "Zenodo preprint, version 1.0.0, 24 December 2026, Appendix A."
-  - title: "Local minimizers of the energy on paths and cycles (Bushaw–Cody–Leffler, Question 5.3)"
-    authors:
-      - "Keita Baba"
-    type: "other"
-    location: "https://github.com/kei825/open-questions-2026/tree/d40fc3a/music/maximally-even-energy"
-    relationship: "background"
-    note: "Earlier GitHub result cited in the preprint; includes the C32 harmonic trap and its family on cycles of length 4x for x at least 8."
 related_formalizations:
   - id: "https://github.com/kei825/open-questions-2026/tree/d40fc3a/music/maximally-even-energy"
     relationship: "independent"
-    note: "Earlier separate Lean formalization of examples for Question 5.3; its code is not imported here."
+    note: "Keita Baba's earlier Lean formalization of examples for Bushaw–Cody–Leffler Question 5.3, cited in the preprint. This project does not import it."
 status:
   scope: >-
     The 25 statements of the published Lean project cover the main results
